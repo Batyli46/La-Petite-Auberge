@@ -1,5 +1,4 @@
 import { forwardRef, ButtonHTMLAttributes } from 'react'
-import { clsx } from 'clsx'
 import { twMerge } from 'tailwind-merge'
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {

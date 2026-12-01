@@ -13,7 +13,6 @@ export function Cuisine() {
           alt="Cuisine du restaurant La Petite Auberge"
           className="absolute inset-0 w-full h-full object-cover opacity-60"
           loading="lazy"
-          decode="async"
         />
         <div className="absolute inset-0 bg-softblack/40" />
       </div>

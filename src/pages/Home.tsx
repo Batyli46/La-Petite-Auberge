@@ -1,9 +1,7 @@
-import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { Button } from '@/components/Button'
 import { Reveal } from '@/components/Reveal'
 import { ChevronRight } from 'lucide-react'
-import { AppLink } from '@/components/Link'
 
 // TODO : remplacer ces URLs Unsplash par les véritables photographies du restaurant.
 const HERO_IMAGE =
@@ -18,7 +16,6 @@ export function Home() {
           alt="Salle du restaurant La Petite Auberge à Rodelle"
           className="absolute inset-0 w-full h-full object-cover object-center"
           loading="eager"
-          decode="async"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-softblack/70 via-transparent to-transparent" />
         <div className="relative z-10 container px-4 lg:px-8 h-full flex flex-col justify-between">

@@ -92,25 +92,26 @@ export function Galerie() {
                 variant="fade"
                 delay={index * 0.05}
                 className="group relative rounded-soft overflow-hidden cursor-pointer border-fine"
-                onClick={() => openModal(index)}
               >
-                <img
-                  src={photo.src}
-                  alt={photo.alt}
-                  className={[
-                    'w-full h-full object-cover transition-transform duration-700 group-hover:scale-105',
-                    isWide ? 'h-64 lg:h-80' : 'h-64 lg:h-80',
-                    isTall ? 'object-center' : '',
-                  ].join(' ')}
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-brown/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                  <Maximize className="w-6 h-6 text-cream" />
-                </div>
-                <div className="absolute bottom-4 left-4 z-10">
-                  <span className="text-cream font-sans text-xs font-medium bg-softblack/60 px-2 py-1 rounded">
-                    {photo.categorie}
-                  </span>
+                <div onClick={() => openModal(index)} className="h-full">
+                  <img
+                    src={photo.src}
+                    alt={photo.alt}
+                    className={[
+                      'w-full h-full object-cover transition-transform duration-700 group-hover:scale-105',
+                      isWide ? 'h-64 lg:h-80' : 'h-64 lg:h-80',
+                      isTall ? 'object-center' : '',
+                    ].join(' ')}
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-brown/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <Maximize className="w-6 h-6 text-cream" />
+                  </div>
+                  <div className="absolute bottom-4 left-4 z-10">
+                    <span className="text-cream font-sans text-xs font-medium bg-softblack/60 px-2 py-1 rounded">
+                      {photo.categorie}
+                    </span>
+                  </div>
                 </div>
               </Reveal>
             )

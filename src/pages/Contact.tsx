@@ -1,5 +1,5 @@
 import { Reveal } from '@/components/Reveal'
-import { MapPin, Phone, Clock as ClockIcon, Mail, Link as LinkIcon } from 'lucide-react'
+import { MapPin, Phone, Mail, Link as LinkIcon } from 'lucide-react'
 import { INFORMATIONS_TEMPORAIRES } from '@/data'
 
 export function Contact() {
@@ -48,7 +48,7 @@ export function Contact() {
                   <a
                     key={i}
                     href={item.href}
-                    target={item.href.startsWith('http') ? '_blank' : undefined}
+                    target={(item.href.startsWith('http') ? '_blank' : undefined) as string | undefined}
                     rel="noopener noreferrer"
                     className="flex items-start gap-4 p-6 rounded-soft border border-fine bg-white hover:bg-cream/40 transition-colors group"
                   >

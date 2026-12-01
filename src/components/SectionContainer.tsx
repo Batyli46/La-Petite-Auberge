@@ -1,4 +1,4 @@
-import { HTMLAttributes, PropsWithChildren } from 'react'
+import { PropsWithChildren } from 'react'
 
 export function SectionContainer({
   className,

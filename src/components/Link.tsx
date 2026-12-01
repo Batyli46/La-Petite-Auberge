@@ -1,17 +1,15 @@
-import { NavLinkProps } from 'react-router-dom'
 import { NavLink } from 'react-router-dom'
 
 export function AppLink({
   className,
-  activeClassName,
   ...props
-}: NavLinkProps) {
+}: React.ComponentPropsWithRef<typeof NavLink>) {
   return (
     <NavLink
       className={({ isActive }) =>
         [
           'text-softblack transition-colors hover:text-brown',
-          isActive ? activeClassName ?? 'text-brown' : '',
+          isActive ? 'text-brown font-medium' : '',
           className ?? '',
         ]
           .filter(Boolean)

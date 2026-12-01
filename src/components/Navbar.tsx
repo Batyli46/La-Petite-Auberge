@@ -34,7 +34,6 @@ export function Navbar() {
               <AppLink
                 key={link.to}
                 to={link.to}
-                activeClassName="text-brown"
                 className={location.pathname === link.to ? 'text-brown font-medium' : 'text-softblack hover:text-brown transition-colors text-sm font-medium'}
               >
                 {link.label}
@@ -83,7 +82,6 @@ export function Navbar() {
                     key={link.to}
                     to={link.to}
                     onClick={() => setIsOpen(false)}
-                    activeClassName="text-brown"
                     className={[
                       'block py-3 text-xl font-serif text-softblack hover:text-brown transition-colors border-b border-fine pb-2',
                       location.pathname === link.to ? 'text-brown' : '',

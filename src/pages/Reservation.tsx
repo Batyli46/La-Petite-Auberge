@@ -1,11 +1,10 @@
 import { useState } from 'react'
 import { Reveal } from '@/components/Reveal'
-import { Phone, Calendar, Clock as ClockIcon, Users, MessageSquare } from 'lucide-react'
+import { Phone, Clock as ClockIcon } from 'lucide-react'
 import { Button } from '@/components/Button'
 
 // TODO : brancher ce formulaire sur un système de réception des demandes
 // (email, webhook, ou API de réservation) une fois configuré par le restaurateur.
-const API_ENDPOINT = 'https://api.lapetiteauberge-rodelle.fr/reservations'
 
 export function Reservation() {
   const [submitting, setSubmitting] = useState(false)
@@ -16,8 +15,7 @@ export function Reservation() {
     setSubmitting(true)
     setStatus('idle')
 
-    const formData = new FormData(e.currentTarget)
-    const donnees = Object.fromEntries(formData)
+    const formData = new FormData(e.currentTarget as HTMLFormElement)
 
     try {
       // Remplacer cet appel par l'intégration réelle une fois configurée.
