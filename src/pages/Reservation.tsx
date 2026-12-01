@@ -7,26 +7,12 @@ import { Button } from '@/components/Button'
 // (email, webhook, ou API de réservation) une fois configuré par le restaurateur.
 
 export function Reservation() {
-  const [submitting, setSubmitting] = useState(false)
-  const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle')
+  const [status, setStatus] = useState<'idle' | 'error'>('idle')
 
-  const onSubmit = async (e: React.FormEvent) => {
+  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    setSubmitting(true)
-    setStatus('idle')
-
-    const formData = new FormData(e.currentTarget as HTMLFormElement)
-
-    try {
-      // Remplacer cet appel par l'intégration réelle une fois configurée.
-      // Exemple : await fetch(API_ENDPOINT, { method: 'POST', body: JSON.stringify(donnees) })
-      await new Promise((r) => setTimeout(r, 1200))
-      setStatus('success')
-    } catch {
-      setStatus('error')
-    } finally {
-      setSubmitting(false)
-    }
+    // Aucun service de réservation n'est encore connecté : ne pas simuler un envoi.
+    setStatus('error')
   }
 
   return (
@@ -76,22 +62,7 @@ export function Reservation() {
           <div className="lg:col-span-6">
             <Reveal variant="slide" delay={0.1}>
               <form onSubmit={onSubmit} className="space-y-5 bg-white p-8 lg:p-10 rounded-soft border border-fine shadow-soft">
-                {status === 'success' ? (
-                  <div className="rounded-soft bg-cream p-6 text-center">
-                    <p className="text-softblack font-serif text-lg mb-3">
-                      Votre demande a été envoyée.
-                    </p>
-                    <p className="text-softblack/70 text-sm">
-                      Nous vous confirmons votre réservation très bientôt.
-                    </p>
-                    <button
-                      onClick={() => setStatus('idle')}
-                      className="mt-4 text-brown font-medium hover:text-brown/80 transition-colors"
-                    >
-                      Nouvelle demande
-                    </button>
-                  </div>
-                ) : (
+                {/* Le formulaire reste visible, mais aucun envoi n'est prétendu tant qu'il n'est pas connecté. */}
                   <>
                     <div className="grid md:grid-cols-2 gap-5">
                       <div>
@@ -174,19 +145,16 @@ export function Reservation() {
                       type="submit"
                       variant="primary"
                       size="lg"
-                      disabled={submitting}
                       className="w-full"
                     >
-                      {submitting ? "Envoi en cours..." : "Envoyer la demande"}
+                      Envoyer la demande
                     </Button>
                     {status === 'error' && (
                       <p className="mt-3 text-sm text-brown/70">
-                        Une erreur est survenue. Merci de nous contacter par
-                        téléphone.
+                        Le formulaire n’est pas encore relié à un service de réservation : votre demande n’a pas été envoyée. Merci de contacter directement le restaurant.
                       </p>
                     )}
                   </>
-                )}
               </form>
             </Reveal>
           </div>
