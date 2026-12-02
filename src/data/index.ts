@@ -82,7 +82,7 @@ export const INFORMATIONS_TEMPORAIRES = {
   telephone: '+33 5 65 00 00 00',
   email: 'contact@lapetiteauberge-rodelle.fr',
   googleMapsUrl:
-    'https://www.google.fr/maps/place/La+Petite+Auberge/@44.4576249,2.6247501',
+    'https://www.google.fr/maps/place/La+Petite+Auberge/@44.4577106,2.6221015,17z/data=!3m1!5s0x12b28f5be9d64f8b:0xca01be789068b525!4m7!3m6!1s0x12b28f7bf0892453:0xd452df6fd1df9aff!8m2!3d44.4577068!4d2.6246764!10e9!16s%2Fg%2F11jj021f6_?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D',
   horaires: {
     mardi: '12h – 14h30 / 19h – 22h',
     mercredi: '12h – 14h30 / 19h – 22h',

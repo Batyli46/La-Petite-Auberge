@@ -28,7 +28,7 @@ export function Footer() {
               Restaurant traditionnel à Rodelle, Aveyron. Une cuisine authentique, des produits du terroir, une atmosphère conviviale.
             </p>
             <div className="mt-8 flex flex-col gap-3">
-              <a href="https://www.google.fr/maps/place/La+Petite+Auberge/@44.4576249,2.6247501" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-cream hover:text-white transition-colors">
+              <a href="https://www.google.fr/maps/place/La+Petite+Auberge/@44.4577106,2.6221015,17z/data=!3m1!5s0x12b28f5be9d64f8b:0xca01be789068b525!4m7!3m6!1s0x12b28f7bf0892453:0xd452df6fd1df9aff!8m2!3d44.4577068!4d2.6246764!10e9!16s%2Fg%2F11jj021f6_?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-cream hover:text-white transition-colors">
                 <span className="w-4 h-4 text-brown/60">📍</span> Rodelle, Aveyron, France
               </a>
               <a href="tel:+33565000000" className="flex items-center gap-2 text-sm text-cream hover:text-white transition-colors">

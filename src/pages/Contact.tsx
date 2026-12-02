@@ -99,7 +99,7 @@ export function Contact() {
               <div className="rounded-soft overflow-hidden border-fine shadow-soft aspect-[4/3]">
                 <iframe
                   title="Localisation de La Petite Auberge à Rodelle"
-                  src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2868.6566741495626!2d2.6247501!3d44.4576249!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47f7d5c5d5d5d5d5%3A0x1234567890abcdef!2sLa%20Petite%20Auberge!5e0!3m2!1sfr!2sfr!4v1700000000000!5m2!1sfr!2sfr`}
+                  src="https://www.google.com/maps?q=La+Petite+Auberge+Rodelle+Aveyron+France&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
