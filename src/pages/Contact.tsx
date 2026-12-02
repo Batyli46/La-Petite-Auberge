@@ -1,5 +1,5 @@
 import { Reveal } from '@/components/Reveal'
-import { MapPin, Phone, Mail, Link as LinkIcon } from 'lucide-react'
+import { MapPin, Phone, Link as LinkIcon } from 'lucide-react'
 import { INFORMATIONS } from '@/data'
 
 export function Contact() {
@@ -33,10 +33,16 @@ export function Contact() {
                     href: 'tel:0988332607',
                   },
                   {
-                    icon: Mail,
-                    title: 'Email',
-                    text: info.email,
-                    href: `mailto:${info.email}`,
+                    icon: LinkIcon,
+                    title: 'Facebook',
+                    text: 'aubergebezonnes',
+                    href: 'https://www.facebook.com/aubergebezonnes',
+                  },
+                  {
+                    icon: LinkIcon,
+                    title: 'Instagram',
+                    text: 'aubergebezonnes',
+                    href: 'https://www.instagram.com/aubergebezonnes',
                   },
                   {
                     icon: LinkIcon,

@@ -9,8 +9,8 @@ const footerLinks = [
 ]
 
 const socials = [
-  { name: 'Instagram', href: '#', icon: 'instagram' },
-  { name: 'Facebook', href: '#', icon: 'facebook' },
+  { name: 'Instagram', href: 'https://www.instagram.com/aubergebezonnes', icon: 'instagram' },
+  { name: 'Facebook', href: 'https://www.facebook.com/aubergebezonnes', icon: 'facebook' },
 ]
 
 export function Footer() {
@@ -34,8 +34,11 @@ export function Footer() {
               <a href="tel:0988332607" className="flex items-center gap-2 text-sm text-cream hover:text-white transition-colors">
                 <span className="w-4 h-4 text-brown/60">📞</span> 09 88 33 26 07
               </a>
-              <a href="mailto:contact@lapetiteauberge-rodelle.fr" className="flex items-center gap-2 text-sm text-cream hover:text-white transition-colors">
-                <span className="w-4 h-4 text-brown/60">✉️</span> contact@lapetiteauberge-rodelle.fr
+              <a href="https://www.facebook.com/aubergebezonnes" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-cream hover:text-white transition-colors">
+                <span className="w-4 h-4 text-brown/60">📘</span> Facebook
+              </a>
+              <a href="https://www.instagram.com/aubergebezonnes" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-cream hover:text-white transition-colors">
+                <span className="w-4 h-4 text-brown/60">📷</span> Instagram
               </a>
             </div>
           </div>
