@@ -1,9 +1,9 @@
 import { Reveal } from '@/components/Reveal'
 import { MapPin, Phone, Mail, Link as LinkIcon } from 'lucide-react'
-import { INFORMATIONS_TEMPORAIRES } from '@/data'
+import { INFORMATIONS } from '@/data'
 
 export function Contact() {
-  const info = INFORMATIONS_TEMPORAIRES
+  const info = INFORMATIONS
 
   return (
     <section className="relative overflow-hidden">
