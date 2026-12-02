@@ -29,8 +29,8 @@ export function Contact() {
                   {
                     icon: Phone,
                     title: 'Téléphone',
-                    text: info.telephone,
-                    href: `tel:${info.telephone}`,
+                    text: '09 88 33 26 07',
+                    href: 'tel:0988332607',
                   },
                   {
                     icon: Mail,

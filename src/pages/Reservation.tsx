@@ -39,10 +39,10 @@ export function Reservation() {
                   <div>
                     <p className="text-softblack font-medium">Par téléphone</p>
                     <a
-                      href="tel:+33565000000"
+                      href="tel:0988332607"
                       className="text-brown font-sans font-medium hover:underline transition-colors"
                     >
-                      +33 5 65 00 00 00
+                      09 88 33 26 07
                     </a>
                   </div>
                 </div>

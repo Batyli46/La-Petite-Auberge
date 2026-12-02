@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Reveal } from '@/components/Reveal'
-import { MENU_TEMPORAIRE, MENUS_TEMPORAIRES } from '@/data'
+import { MENU, MENUS } from '@/data'
 
-type Categorie = keyof typeof MENU_TEMPORAIRE
+type Categorie = keyof typeof MENU
 
 const CATEGORIES: Record<Categorie, { label: string }> = {
   entrees: { label: 'Entrées' },
@@ -13,11 +13,12 @@ const CATEGORIES: Record<Categorie, { label: string }> = {
 }
 
 export function Carte() {
-  const [active, setActive] = useState<Categorie>('entrees')
+  const [active, setActive] = useState<Categorie>('plats')
+
+  const plats = MENU[active]
 
   return (
     <section className="relative overflow-hidden">
-      {/* Décor subtil en fond */}
       <div className="absolute top-0 left-0 w-full h-full -z-10 bg-offwhite" />
 
       <div className="container px-4 lg:px-8 py-26 lg:py-34">
@@ -29,16 +30,21 @@ export function Carte() {
             <h2 className="text-4xl lg:text-5xl font-serif text-softblack mb-6 leading-tight">
               Une carte au fil des saisons
             </h2>
-            <p className="text-lg text-softblack/70 font-sans leading-relaxed max-w-2xl mx-auto">
-              Nos plats évoluent avec les produits du marché. Les informations
-              ci-dessous sont <strong>temporaires</strong> et seront remplacées
-              par la véritable carte dès validation par le restaurateur.
-            </p>
+            {plats.length === 0 && (
+              <p className="text-lg text-softblack/70 font-sans leading-relaxed max-w-2xl mx-auto">
+                Cette catégorie sera complétée prochainement par le
+                restaurateur.
+              </p>
+            )}
+            {plats.length > 0 && (
+              <p className="text-lg text-softblack/70 font-sans leading-relaxed max-w-2xl mx-auto">
+                Nos plats évoluent avec les produits du marché.
+              </p>
+            )}
           </div>
         </Reveal>
 
         <div className="flex flex-col lg:flex-row gap-8">
-          {/* Navigation catégories */}
           <div className="lg:w-72 flex-shrink-0 sticky top-24">
             <div className="space-y-2">
               {(Object.keys(CATEGORIES) as Categorie[]).map((cat) => (
@@ -58,34 +64,37 @@ export function Carte() {
             </div>
           </div>
 
-          {/* Contenu */}
           <div className="flex-1 space-y-16">
-            {MENU_TEMPORAIRE[active].map((plat) => (
-                <motion.div
-                  key={plat.id}
-                  initial={{ opacity: 0, x: -20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.4 }}
-                  className="flex items-baseline gap-4 border-b border-fine pb-8 last:border-0"
-                >
-                  <div className="flex-1">
-                    <h4 className="text-xl font-serif text-softblack">
-                      {plat.nom}
-                    </h4>
+            {plats.map((plat) => (
+              <motion.div
+                key={plat.id}
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.4 }}
+                className="flex items-baseline gap-4 border-b border-fine pb-8 last:border-0"
+              >
+                <div className="flex-1">
+                  <h4 className="text-xl font-serif text-softblack">
+                    {plat.nom}
+                  </h4>
+                  {plat.description && (
                     <p className="text-softblack/70 text-sm mt-1 leading-relaxed">
                       {plat.description}
                     </p>
-                  </div>
-                  <span className="text-softblack font-sans font-medium whitespace-nowrap">
-                    {plat.prix} €
-                  </span>
-                </motion.div>
-              ))}
-            </div>
+                  )}
+                </div>
+                <span className="text-softblack font-sans font-medium whitespace-nowrap">
+                  {plat.prix} €
+                </span>
+              </motion.div>
+            ))}
           </div>
+        </div>
+
+        {MENUS.length > 0 && (
           <Reveal variant="fade" delay={0.2} className="mt-20 border-t border-fine pt-16">
             <div className="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
-              {MENUS_TEMPORAIRES.map((menu) => (
+              {MENUS.map((menu) => (
                 <div
                   key={menu.nom}
                   className="p-8 rounded-soft border border-fine bg-white"
@@ -101,13 +110,14 @@ export function Carte() {
                     <span className="text-softblack/60 text-sm">€</span>
                   </div>
                   <p className="text-xs text-softblack/50 mt-2">
-                    Temporaire — à confirmer par le restaurateur.
+                    À confirmer par le restaurateur.
                   </p>
                 </div>
               ))}
             </div>
           </Reveal>
-        </div>
-      </section>
+        )}
+      </div>
+    </section>
   )
 }

@@ -40,7 +40,7 @@ export function Navbar() {
               </AppLink>
             ))}
             <a
-              href="tel:+33565000000"
+              href="tel:0988332607"
               className="text-xs font-medium text-brown underline decoration-brown/40 decoration-2 underline-offset-4 hover:decoration-brown hover:text-brown transition-all"
             >
               <Phone className="w-3 h-3 mr-1.5" /> Réserver
@@ -91,7 +91,7 @@ export function Navbar() {
                   </AppLink>
                 ))}
                 <a
-                  href="tel:+33565000000"
+                  href="tel:0988332607"
                   onClick={() => setIsOpen(false)}
                   className="block py-3 text-xl font-serif text-brown hover:text-softblack transition-colors border-b border-fine pb-2"
                 >

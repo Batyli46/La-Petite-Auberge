@@ -16,7 +16,7 @@ export function SchemaOrg() {
       name: 'La Petite Auberge',
       description: 'Restaurant traditionnel à Rodelle, Aveyron. Cuisine authentique, produits du terroir, atmosphère conviviale.',
       url: 'https://lapetiteauberge-rodelle.fr',
-      telephone: '+33 5 65 00 00 00',
+      telephone: '09 88 33 26 07',
       priceRange: '€€',
       servesCuisine: 'Cuisine traditionnelle française, produits du terroir aveyronnais',
       address: {
